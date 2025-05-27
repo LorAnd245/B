@@ -188,7 +188,6 @@ function avviaTimer() {
         if (tempoRimanente <= 0) { // Se il tempo è scaduto
             clearInterval(timer); // Ferma il timer
             avviaDecrementoPremio(); // Avvia il decremento del premio
-            document.querySelector('.freeze').style.display = 'block'; // Mostra il pulsante freeze
         }
     }, 1000); // Ogni secondo
 }
@@ -201,6 +200,11 @@ function avviaDecrementoPremio() {
         if (premio > 0) { // Se il premio è maggiore di zero
             premio -= 2000; // Decrementa il premio di 2000€
             valorePremio.textContent = '€' + premio; // Aggiorna il display
+            if (premio <= 30000) {
+                document.querySelector('.freeze').style.display = 'block';
+           } else {
+                document.querySelector('.freeze').style.display = 'none';
+             }
             if (premio <= 0) { // Se il premio è esaurito
                 fineGioco(false); // Termina il gioco
             }
