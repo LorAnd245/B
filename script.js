@@ -6,9 +6,6 @@ let premio = 100000; // Premio iniziale
 let giocoAttivo = true; // Stato del gioco
 let intervalloDecremento; // Intervallo per il decremento del premio
 let ordineRisposte = []; // Array per tenere l'ordine delle risposte
-let ultimoCuboSbagliato = 0; // Ultimo cubo sbagliato
-let ultimoCuboCorretto = 0; // Ultimo cubo corretto
-let cuboPiuLontanoSbagliato = 0; // Cubo più lontano sbagliato
  
 // Database delle domande
 const domande = [
@@ -123,9 +120,6 @@ const domande = [
 function inizializzaGioco() {
     // Resetta tutte le variabili
     cuboCorrente = 0;
-    ultimoCuboSbagliato = 0;
-    ultimoCuboCorretto = 0;
-    cuboPiuLontanoSbagliato = 0;
     tempoRimanente = 140;
     premio = 100000;
     giocoAttivo = true;
@@ -283,20 +277,7 @@ function gestisciRisposta(isCorretta) {
     }
 }
  
-// Resetta i cubi
-function resettaCubi() {
-    const cubi = document.querySelectorAll('.cubo'); // Seleziona tutti i cubi
-    for (let i = 0; i < cubi.length; i++) { // Per ogni cubo
-        if (i < cuboCorrente) { // Se è prima del cubo corrente
-            cubi[i].className = 'cubo yellow'; // Diventa giallo
-        } else if (i === cuboCorrente) { // Se è il cubo corrente
-            cubi[i].className = 'cubo wrong'; // Diventa rosso
-        } else { // Altrimenti
-            cubi[i].className = 'cubo'; // Torna blu
-        }
-    }
-}
- 
+
 // Termina il gioco
 function fineGioco(vittoria) {
     giocoAttivo = false; // Disattiva il gioco
