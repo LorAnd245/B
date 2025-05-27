@@ -1,0 +1,174 @@
+/* Reset base */
+* {
+    margin: 0; /* Rimuove i margini */
+    padding: 0; /* Rimuove il padding */
+    box-sizing: border-box; /* Include padding e bordi nella larghezza */
+}
+ 
+/* Stile del corpo */
+body {
+    font-family: Arial, sans-serif; /* Font */
+    background-color: #000; /* Sfondo nero */
+    color: #fff; /* Testo bianco */
+    min-height: 100vh; /* Altezza minima */
+    display: flex; /* Centra il contenuto */
+    justify-content: center;
+    align-items: center;
+}
+ 
+/* Contenitore principale */
+.contenitore {
+    width: 95%; /* Larghezza */
+    max-width: 1600px; /* Larghezza massima */
+    background-color: #000; /* Sfondo nero */
+    padding: 20px; /* Spazio interno */
+}
+ 
+/* Titolo */
+h1 {
+    text-align: center; /* Centra il testo */
+    color: #ffd700; /* Colore giallo */
+    font-size: 72px; /* Dimensione */
+    font-weight: bold; /* Grassetto */
+    margin-bottom: 40px; /* Spazio sotto */
+    text-shadow: 0 0 10px #ffd700; /* Ombra */
+}
+ 
+/* Info (timer e premio) */
+.info {
+    display: flex; /* Allinea orizzontalmente */
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+ 
+/* Timer */
+.timer {
+    background-color: #ffd700; /* Sfondo giallo */
+    color: #000; /* Testo nero */
+    padding: 15px 30px; /* Spazio interno */
+    border-radius: 10px; /* Angoli arrotondati */
+    font-size: 24px; /* Dimensione */
+    font-weight: bold; /* Grassetto */
+}
+ 
+/* Premio */
+.premio {
+    text-align: center; /* Centra il testo */
+}
+ 
+.titolo {
+    color: #ffd700; /* Colore giallo */
+    font-size: 18px; /* Dimensione */
+    margin-bottom: 5px; /* Spazio sotto */
+}
+ 
+.valore {
+    background-color: #ffd700; /* Sfondo giallo */
+    color: #000; /* Testo nero */
+    padding: 15px 30px; /* Spazio interno */
+    border-radius: 10px; /* Angoli arrotondati */
+    font-size: 24px; /* Dimensione */
+    font-weight: bold; /* Grassetto */
+}
+ 
+/* Quando il premio sta decrementando */
+.valore.decrementing {
+    background-color: #ff0000; /* Sfondo rosso */
+    color: #fff; /* Testo bianco */
+}
+ 
+/* Contenitore dei cubi */
+.cubi {
+    display: flex; /* Allinea orizzontalmente */
+    justify-content: center;
+    gap: 10px; /* Spazio tra i cubi */
+    margin: 30px 0; /* Spazio sopra e sotto */
+    overflow-x: auto; /* Scroll orizzontale */
+    padding: 10px 0;
+}
+ 
+/* Cubi */
+.cubo {
+    width: 60px; /* Larghezza */
+    height: 60px; /* Altezza */
+    background-color: #00f; /* Sfondo blu */
+    border: 3px solid #000; /* Bordo nero */
+    transition: all 0.3s; /* Animazione */
+}
+ 
+/* Ultimo cubo più grande */
+.cubo:last-child {
+    width: 70px; /* Larghezza maggiore */
+    height: 70px; /* Altezza maggiore */
+}
+ 
+/* Colori dei cubi */
+.cubo.correct {
+    background-color: #0f0; /* Verde */
+}
+ 
+.cubo.wrong {
+    background-color: #f00; /* Rosso */
+}
+ 
+.cubo.orange {
+    background-color: #ffa500; /* Arancione */
+}
+ 
+/* Domanda */
+.domanda {
+    text-align: center; /* Centra il testo */
+    margin-top: 30px; /* Spazio sopra */
+}
+ 
+.domanda h2 {
+    color: #ffd700; /* Colore giallo */
+    margin-bottom: 20px; /* Spazio sotto */
+    font-size: 24px; /* Dimensione */
+}
+ 
+/* Risposte */
+.risposte {
+    display: flex; /* Allinea orizzontalmente */
+    justify-content: center;
+    gap: 20px; /* Spazio tra i pulsanti */
+}
+ 
+/* Pulsanti */
+.risposta {
+    background-color: #ffd700; /* Sfondo giallo */
+    color: #000; /* Testo nero */
+    border: none; /* Rimuove il bordo */
+    padding: 15px 30px; /* Spazio interno */
+    font-size: 18px; /* Dimensione */
+    border-radius: 10px; /* Angoli arrotondati */
+    cursor: pointer; /* Cursore a mano */
+}
+ 
+/* Pulsante freeze */
+.freeze {
+    display: none; /* Nascosto all'inizio */
+    margin: 30px auto; /* Centrato */
+    background-color: #00f; /* Sfondo blu */
+    color: #fff; /* Testo bianco */
+    border: none; /* Rimuove il bordo */
+    padding: 15px 30px; /* Spazio interno */
+    font-size: 24px; /* Dimensione */
+    font-weight: bold; /* Grassetto */
+    border-radius: 10px; /* Angoli arrotondati */
+    cursor: pointer; /* Cursore a mano */
+}
+ 
+/* Pulsante rigioca */
+.rigioca {
+    display: none; /* Nascosto all'inizio */
+    margin: 30px auto; /* Centrato */
+    background-color: #ffd700; /* Sfondo giallo */
+    color: #000; /* Testo nero */
+    border: none; /* Rimuove il bordo */
+    padding: 15px 30px; /* Spazio interno */
+    font-size: 18px; /* Dimensione */
+    border-radius: 10px; /* Angoli arrotondati */
+    cursor: pointer; /* Cursore a mano */
+}
