@@ -204,7 +204,7 @@ function avviaDecrementoPremio() {
                 document.querySelector('.freeze').style.display = 'block';
            } else {
                 document.querySelector('.freeze').style.display = 'none';
-             }
+            }
             if (premio <= 0) { // Se il premio è esaurito
                 fineGioco(false); // Termina il gioco
             }
@@ -215,9 +215,6 @@ function avviaDecrementoPremio() {
  
 function gestisciFreeze() {
     if (!giocoAttivo) return; // Se il gioco non è attivo, esci
-
-    // Controlla se il premio è inferiore a 30.000
-    if (premioCorrente >= 30000) return;
 
     // Ferma il decremento del premio
     clearInterval(intervalloDecremento);
